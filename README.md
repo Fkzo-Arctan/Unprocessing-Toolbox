@@ -1,4 +1,4 @@
-# UNPROCESSING-TOOLBOX — A gaming toolbox for QGIS
+# UNPROCESSING-TOOLBOX - A gaming toolbox for QGIS
 
 **QGrandPrix · A playable geospatial proof of concept**  
 Experimental release: **0.1** · [Version française](README.fr.md) · [ArcTan°](https://arctan.fr/)
