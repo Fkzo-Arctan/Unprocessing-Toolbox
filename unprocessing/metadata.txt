@@ -1,0 +1,15 @@
+[general]
+name=UNPROCESSING-TOOLBOX
+qgisMinimumVersion=3.44
+qgisMaximumVersion=4.99
+version=0.1
+experimental=True
+description=Geographic gaming platform for QGIS
+about=Launcher and Game SDK for games that utilize QGIS’s native data, canvas, and 3D rendering. Includes the kart racing demo game QGrandPrix
+author=ArcTan°
+category=Plugins
+icon=assets/icon.svg
+homepage=https://github.com/Fkzo-Arctan/Unprocessing-Toolbox
+repository=https://github.com/Fkzo-Arctan/Unprocessing-Toolbox
+tracker=https://github.com/Fkzo-Arctan/Unprocessing-Toolbox/issues
+email=contact@arctan.fr

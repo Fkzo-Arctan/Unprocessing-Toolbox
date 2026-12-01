@@ -1,0 +1,17 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+*.gpkg-wal
+*.gpkg-shm
+*.gpkg-journal
+*.relief-3d-*.tif
+*.qgs~
+*.qgz~
+dist/
+build/
