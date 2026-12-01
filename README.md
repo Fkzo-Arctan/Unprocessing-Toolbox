@@ -2,6 +2,11 @@
 
 **QGrandPrix · A playable geospatial proof of concept**  
 Experimental release: **0.1** · [Version française](README.fr.md) · [ArcTan°](https://arctan.fr/)
+[![Download v0.1](https://img.shields.io/badge/Download-v0.1-1c8f79?style=for-the-badge&logo=qgis&logoColor=white)](https://github.com/Fkzo-Arctan/Unprocessing-Toolbox/releases/tag/v0.1)
+![QGIS](https://img.shields.io/badge/QGIS-3.44%2B-589632?logo=qgis&logoColor=white)
+![License](https://img.shields.io/badge/License-GPLv3-blue)
+![Status](https://img.shields.io/badge/Status-Experimental-orange)
+![Python](https://img.shields.io/badge/Language-Python-3776AB?logo=python&logoColor=white)
 
 What if a GIS could also be a game engine? UNPROCESSING explores the creative and educational potential of QGIS by turning real geographic data, project layers and native 3D views into interactive game worlds. Its first game, **QGrandPrix**, is a small arcade kart racer inspired by projects such as SuperTuxKart. It does not embed or require SuperTuxKart.
 
